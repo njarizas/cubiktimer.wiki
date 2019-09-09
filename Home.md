@@ -1,2 +1,2 @@
-<h1>Cubik timer</h1>
+<h1>CubikTimer</h1>
 <hr>
